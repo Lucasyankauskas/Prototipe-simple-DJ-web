@@ -210,51 +210,16 @@ body {
 /*----------------------------------- EVENTS -----------------------------------*/
 
 .events {
-    display: grid;
-    grid-template-columns: 800px 1fr;
+    display: block;
+    width: 100%;
     background: #000;
     color: #fff;
-    align-items: center;
-    min-height: 0;
+    min-height: 400px;
 }
 
-.events-image {
-    width: 100%;
-    height: 400px;
-    aspect-ratio: auto;
-    position: relative;
-    overflow: hidden;
-}
-
-.events-image::before,
-.events-image::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 20%;
-    z-index: 1;
-    pointer-events: none;
-}
-
-.events-image::before {
-    left: 0;
-    background: linear-gradient(to right, #000 0%, transparent 100%);
-}
-
-.events-image::after {
-    right: 0;
-    background: linear-gradient(to left, #000 0%, transparent 100%);
-}
-
-.events-image img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-}
 
 .events-content {
+    width: 100%;
     min-width: 0;
     padding: 25px 100px;
     display: flex;
@@ -863,17 +828,11 @@ body {
         gap: 25px;
     }
 
-
-
-    /* EVENTS */
-
     .events {
-        grid-template-columns: 40% 60%;
+        min-height: 500px;
     }
 
-    .events-image {
-        height: 400px;
-    }
+
 
 
     /* ABOUT */
@@ -977,13 +936,8 @@ body {
         gap: 20px;
     }
 
-
     .events {
-    grid-template-columns: 40% 60%;
-    }
-
-    .events-image {
-        height: 380px;
+        min-height: 500px;
     }
 
     #About .modal-dialog {
@@ -1086,7 +1040,7 @@ body {
     }
 
     .events {
-    grid-template-columns: 40% 60%;
+        min-height: 500px;
     }
 
     .events-content {
@@ -1239,12 +1193,9 @@ body {
     }
 
     .events {
-    grid-template-columns: 40% 60%;
+        min-height: 500px;
     }
 
-    .events-image {
-        height: 420px;
-    }
 
     .footer {
     box-sizing: border-box;
@@ -1393,12 +1344,9 @@ body {
         height: 32px;
     }
 
-.events {
-    grid-template-columns: 60% 40%;
-    }
 
-.events-image {
-    height: 450px;
+    .events {
+        min-height: 500px;
     }
 
 .events-content {
@@ -1734,33 +1682,6 @@ body {
     background: rgba(0, 0, 0, 0.45);
     z-index: 1;
     pointer-events: none;
-    }
-
-    .events-image {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        z-index: 0;
-    }
-
-    .events-image img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-    }
-
-    .events-image::before {
-        width: 100%;
-        height: 55%;
-        top: auto;
-        bottom: 0;
-        background: linear-gradient(to top, #000 0%, transparent 100%);
-    }
-
-    .events-image::after {
-        display: none;
     }
 
     .events-content {
