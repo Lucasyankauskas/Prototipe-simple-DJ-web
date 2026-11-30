@@ -1720,7 +1720,7 @@ body {
     }
 
     .events-timeline {
-        order: 1;
+        order: 2;
         margin-top: auto;
         margin-bottom: 65px;
     }
@@ -1738,17 +1738,21 @@ body {
     }
 
     .events-content h2 {
-        order: 2;
+        order: 0;
         font-size: 20px;
         letter-spacing: 2px;
         margin: 0;
     }
 
     .events-title-line {
-        order: 3;
+        order: 1;
         margin-top: 3px;
         margin-bottom: 0;
         width: 55px;
+    }
+
+    .event:nth-child(n+4) {
+        display: none;
     }
 
 
