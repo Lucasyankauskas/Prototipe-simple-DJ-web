@@ -169,7 +169,7 @@ body {
 .social-buttons {
     position: absolute;
     left: 3%;
-    top: 60%;
+    top: 70%;
     display: flex;
     flex-direction: column;
     gap: 35px;
@@ -193,6 +193,10 @@ body {
     display: none;
 }
 
+
+.spotify {
+    display: none !important;   
+}
 
 
 
