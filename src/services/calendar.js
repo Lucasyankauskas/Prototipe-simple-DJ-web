@@ -1,8 +1,12 @@
-
 import { google } from 'googleapis';
+import { existsSync } from 'node:fs';
+
+const credentialsPath = existsSync('/etc/secrets/google-credentials.json')
+    ? '/etc/secrets/google-credentials.json'
+    : './google-credentials.json';
 
 const auth = new google.auth.GoogleAuth({
-    keyFile: './google-credentials.json',
+    keyFile: credentialsPath,
     scopes: [
         'https://www.googleapis.com/auth/calendar.readonly'
     ]
@@ -21,10 +25,6 @@ export async function getUpcomingEvents() {
         singleEvents: true,
         orderBy: 'startTime'
     });
-
-    console.log('Eventos recibidos:', response.data.items);
-
-    return response.data.items || [];
 
     return response.data.items || [];
 }
