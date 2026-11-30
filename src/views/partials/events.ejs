@@ -1,10 +1,48 @@
 
 <section class="events" id="events">
-        <!-- TIMELINE -->
     <div class="events-content">
         <h2 data-i18n="events.title">Últimas fechas</h2>
         <div class="events-title-line"></div>
-        <div class="events-timeline"></div>
-    </div>
 
+        <div class="events-timeline">
+
+            <% if (events && events.length > 0) { %>
+
+                <% events.forEach(event => {
+                    const fechaEvento = event.start.dateTime
+                        ? new Date(event.start.dateTime)
+                        : new Date(event.start.date + 'T12:00:00');
+
+                    const partesFecha = new Intl.DateTimeFormat('es-AR', {
+                        day: '2-digit',
+                        month: '2-digit',
+                        year: '2-digit',
+                        timeZone: 'America/Argentina/Buenos_Aires'
+                    }).formatToParts(fechaEvento);
+
+                    const dia = partesFecha.find(p => p.type === 'day').value;
+                    const mes = partesFecha.find(p => p.type === 'month').value;
+                    const anio = partesFecha.find(p => p.type === 'year').value;
+                %>
+
+                    <div class="event">
+                        <span class="event-dot"></span>
+
+                        <time datetime="<%= event.start.dateTime || event.start.date %>">
+                            <%= dia %>.<%= mes %>.<%= anio %>
+                        </time>
+
+                        <h3><%= event.summary || 'Evento' %></h3>
+
+                        <% if (event.location) { %>
+                            <p class="event-location"><%= event.location %></p>
+                        <% } %>
+                    </div>
+
+                <% }); %>
+
+            <% } %>
+
+        </div>
+    </div>
 </section>

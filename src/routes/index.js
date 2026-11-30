@@ -1,10 +1,28 @@
 import { Router } from 'express';
 import nodemailer from 'nodemailer';
+import { getUpcomingEvents } from '../services/calendar.js';
 
 const router = Router();
 
 
-router.get('/', (req, res) => res.render('index', { title: 'Home' }));
+router.get('/', async (req, res) => {
+    try {
+        const events = await getUpcomingEvents();
+
+        res.render('index', {
+            title: 'Home',
+            events
+        });
+
+    } catch (error) {
+        console.error('Error al obtener eventos de Google Calendar:', error);
+
+        res.render('index', {
+            title: 'Home',
+            events: []
+        });
+    }
+});
 
 router.get('/about', (req, res) => res.render('about', { title: 'About Me' }));
 
