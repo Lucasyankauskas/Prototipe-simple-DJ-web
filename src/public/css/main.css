@@ -826,7 +826,7 @@ body {
 
 
     .hero {
-        height: 100svh;
+        height: 90vh;
         min-height: 1000px;
         max-height: 1000px;
     }
@@ -930,13 +930,15 @@ body {
 /* LAPTOP 1440 */
 
 
+/* test hero 100% pantalla */
+
 @media (max-width: 1440px) and (min-width: 1371px) {
 
 
     .hero {
-        height: 100svh;
-        min-height: 800px;
-        max-height: 900px;
+        height: 90svh;
+        min-height: 700px;
+        max-height: 800px;
     }
 
 .contenido-hero {
@@ -951,8 +953,8 @@ body {
     }
 
 .fondo-home {
-        width: 140%;
-        left: -15%;
+        width: 120%;
+        left: -6%;
     }
 
     .social-buttons img {
@@ -1046,7 +1048,7 @@ body {
 @media (max-width: 1370px) and (min-width: 992px) {
 
     .hero {
-        height: 100svh;
+        height: 90vh;
         min-height: 700px;
         max-height: 750px;
     }
@@ -1188,7 +1190,7 @@ body {
 
 
     .hero {
-        height: 100svh;
+        height: 90vh;
         min-height: 550px;
         max-height: 600px;
     }
@@ -1346,7 +1348,7 @@ body {
 @media (max-width: 768px) and (min-width: 577px) {
 
     .hero {
-        height: 100svh;
+        height: 90vh;
         min-height: 400px;
         max-height: 450px;
     }
