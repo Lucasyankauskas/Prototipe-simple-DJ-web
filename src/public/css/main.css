@@ -1346,7 +1346,7 @@ body {
 @media (max-width: 768px) and (min-width: 577px) {
 
     .hero {
-        height: calc(100svh + 50px);
+        height: calc(100svh - 100px);
         min-height: 400px;
         max-height: 450px;
     }
