@@ -1036,12 +1036,12 @@ body {
     }
 
 .fondo-home {
-    width: auto;
-    height: 100%;
+    width: min(150%, 90vh);
+    height: auto;
     max-width: none;
-    max-height: 100%;
-    left: auto;
-    right: -10%;
+    max-height: none;
+    left: -15%;
+    right: auto;
     bottom: 0;
     top: auto;
     object-fit: contain;
