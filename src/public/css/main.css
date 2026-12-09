@@ -1036,8 +1036,15 @@ body {
     }
 
 .fondo-home {
-        width: 150%;
-        left: -15%;
+    width: auto;
+    height: 100%;
+    max-width: none;
+    max-height: 100%;
+    left: auto;
+    right: -10%;
+    bottom: 0;
+    top: auto;
+    object-fit: contain;
     }
 
     .events {
@@ -1494,9 +1501,6 @@ body {
 }
 
 }
-
-
-
 
 
 
