@@ -216,76 +216,85 @@ body {
 .events {
     display: block;
     width: 100%;
+    height: 100dvh;
+    min-height: 600px;
     background: #000;
     color: #fff;
-    min-height: 400px;
 }
 
 
 .events-content {
     width: 100%;
-    min-width: 0;
-    padding: 55px 100px 25px;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 10vh 100px 45px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
 }
 
 .events-content h2 {
     font-family: inherit;
-    font-size: 40px;
+    font-size: 60px;
     font-weight: 400;
-    letter-spacing: 5px;
+    letter-spacing: 6px;
     margin: 0;
 }
 
 .events-title-line {
-    width: 34px;
+    width: 45px;
     height: 2px;
     background: #ff6464;
-    margin-top: 3px;
-    margin-bottom: 70px;
+    margin-top: 8px;
+    margin-bottom: 0;
 }
 
 .events-timeline {
     display: flex;
-    align-items: flex-start;
+    flex-direction: column;
     position: relative;
-    gap: 0;
-    margin-top: 40px;
+    gap: 35px;
+    margin-top: auto;
+    margin-bottom: auto;
 }
 
 .events-timeline::before {
     content: "";
     position: absolute;
-    top: 7px;
-    left: 7px;
-    right: 10px;
-    height: 1px;
+    top: 8px;
+    bottom: 8px;
+    left: 8px;
+    width: 1px;
+    height: auto;
     background: #666;
 }
 
 .event {
     position: relative;
     z-index: 1;
-    flex: 1;
+    flex: none;
     min-width: 0;
-    padding-right: 8px;
+    padding-left: 40px;
+    padding-right: 0;
 }
 
 .event-dot {
+    position: absolute;
+    left: 0;
+    top: 0;
     display: block;
     width: 17px;
     height: 17px;
     border: 1px solid #777;
     border-radius: 50%;
     background: #000;
-    margin-bottom: 7px;
+    margin: 0;
 }
 
 .event:first-child .event-dot {
     width: 17px;
     height: 17px;
+    left: 0;
     border-color: #ff6464;
 }
 
@@ -293,32 +302,34 @@ body {
 .event:not(:first-child) .event-dot {
     width: 13px;
     height: 13px;
+    left: 2px;
     border-color: #777;
 }
 
 .event time {
     display: block;
     font-family: 'Helvetica Neue', Inter, sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 400;
     letter-spacing: 2px;
+    margin-bottom: 5px;
     color: #aaa;
 }
 
 .event h3 {
     font-family: 'Helvetica Neue Medium', 'Helvetica Neue', Inter, sans-serif;
-    font-size: 14px;
+    font-size: 19px;
     font-weight: 700;
     letter-spacing: 1px;
     margin-top: 5px;
-    margin-bottom: 3px;
+    margin-bottom: 5px;
 }
 
 .event-location {
     font-family: 'Helvetica Neue', Inter, sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 400;
-    letter-spacing: 0.5px;
+    letter-spacing: 1px;
     color: #888;
     margin:0;
 }
@@ -352,18 +363,20 @@ body {
     position: relative;
     display: flex;
     width: 100%;
-    clear: both;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     min-height: 70px;
     padding: 5px 15px;
     background-color: #050505;
-    border-top: 1px solid #333;
     color: #555;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 /* FIRMA */
+
+.footer-signature {
+    margin: 0 auto;
+}
 
 .footer-signature img {
     width: 120px;
@@ -372,39 +385,11 @@ body {
     opacity: 0.3;
 }
 
-/* COPYRIGHT */
+/* OCULTAR COPYRIGHT Y BOOKINGS */
 
-.footer-copy {
-    color: #4B4B4B;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 16px;
-    letter-spacing: 0.5px;
-}
-
-/* BOOKINGS */
-
+.footer-copy,
 .footer-bookings {
-    color: #4B4B4B;
-    text-align: center;
-    font-size: 16px;
-    line-height: 1.3;
-}
-
-.footer-bookings div {
-    font-weight: 700;
-    letter-spacing: 1.5px;
-}
-
-.footer-bookings a {
-    color: #4B4B4B;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.footer-bookings a:hover {
-    color: #fff;
+    display: none;
 }
 
 
@@ -937,8 +922,8 @@ body {
 
     .hero {
         height: 90svh;
-        min-height: 700px;
-        max-height: 800px;
+        min-height: 600px;
+        max-height: 770px;
     }
 
 .contenido-hero {
@@ -1073,14 +1058,6 @@ body {
         min-height: 500px;
     }
 
-    .events-content {
-    padding: 25px 35px;
-    }
-
-    .events-content h2 {
-    font-size: 30px;
-    letter-spacing: 4px;
-    }
 
     .footer {
     box-sizing: border-box;
@@ -1221,11 +1198,6 @@ body {
     .social-buttons {
         gap: 10px;
     }
-
-    .events {
-        min-height: 500px;
-    }
-
 
     .footer {
     box-sizing: border-box;
@@ -1372,20 +1344,6 @@ body {
 .social-buttons img {
         width: 32px;
         height: 32px;
-    }
-
-
-    .events {
-        min-height: 500px;
-    }
-
-.events-content {
-    padding: 25px 25px;
-    }
-
-.events-content h2 {
-    font-size: 25px;
-    letter-spacing: 3px;
     }
 
     .footer {
@@ -1696,13 +1654,9 @@ body {
 
 
     .events {
-        position: relative;
-        display: block;
-        width: 100%;
-        height: 360px;
-        min-height: 360px;
-        overflow: hidden;
-        background: #000;
+    height: 100dvh;
+    min-height: 650px;
+    overflow: hidden;
     }
 
     .events::after {
@@ -1715,50 +1669,61 @@ body {
     }
 
     .events-content {
-        position: relative;
-        z-index: 2;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
-        width: 100%;
-        height: 100%;
-        padding: 20px;
+    height: 100%;
+    padding: 45px 25px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
     }
 
     .events-timeline {
-        order: 2;
-        margin-top: auto;
-        margin-bottom: 65px;
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(18px, 2.5vh, 28px);
+    margin-top: auto;
+    margin-bottom: auto;
     }
 
     .events-timeline::before {
-        right: 10px;
+    top: 8px;
+    bottom: 8px;
+    left: 8px;
+    right: auto;
+    width: 1px;
+    height: auto;
     }
 
     .event time {
-        font-size: 11px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
     }
 
     .event h3 {
-        font-size: 13px;
+        font-size: 17px;
+        margin: 0 0 5px;
     }
 
     .events-content h2 {
-        order: 0;
-        font-size: 20px;
-        letter-spacing: 2px;
-        margin: 0;
+    order: 0;
+    font-size: 27px;
+    letter-spacing: 3px;
+    margin: 0;
     }
 
     .events-title-line {
-        order: 1;
-        margin-top: 3px;
-        margin-bottom: 0;
-        width: 55px;
+    order: 1;
+    width: 55px;
+    margin-top: 6px;
+    margin-bottom: 0;
     }
 
-    .event:nth-child(n+4) {
-        display: none;
+    .event-location {
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0;
     }
 
 
