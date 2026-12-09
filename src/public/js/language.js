@@ -46,7 +46,7 @@ const translations = {
         "contact.send": "Send",
         "contact.sending": "Sending...",
 
-        "events.title": "Upcoming Events",
+        "events.title": "Next Events",
 
         "footer.bookings": "Bookings",
 
