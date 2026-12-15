@@ -218,7 +218,7 @@ body {
 .events {
     display: block;
     width: 100%;
-    height: 100dvh;
+    height: calc(100dvh - 80px);
     min-height: 600px;
     background: #000;
     color: #fff;
@@ -1504,6 +1504,25 @@ body {
 
 
 
+/* HOME - TABLETS EN VERTICAL */
+
+@media (min-width: 577px) and (max-width: 991px) and (orientation: portrait) {
+
+    .firma {
+        width: 150%;
+        left: -5%;
+        top: 14%;
+    }
+
+    .fondo-home {
+        width: 150%;
+        left: -20%;
+        bottom: 0;
+    }
+
+}
+
+
 /* ------------- MOBILE 576 ----------------*/
 
 
@@ -1547,11 +1566,11 @@ body {
     color: #999;
     }
 
-.language-link.active {
+    .language-link.active {
     color: #fff;
     }
 
-.language-link:hover {
+    .language-link:hover {
     color: #fff;
     }
 
@@ -1600,7 +1619,7 @@ body {
     display: none;
     }
 
-.contenido-hero .hero-columna:last-child {
+    .contenido-hero .hero-columna:last-child {
     position: absolute;
     inset: 0;
     flex: 0 0 100%;
@@ -1636,7 +1655,7 @@ body {
 
 
     .events {
-    height: 100dvh;
+    height: calc(100dvh - 80px);
     min-height: 650px;
     overflow: hidden;
     }
