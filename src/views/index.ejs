@@ -51,5 +51,64 @@
 
     <%- include('partials/events') %>
     <%- include('partials/footer') %>
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const events = document.querySelector(".events");
+
+    if (!events) return;
+
+    let animating = false;
+
+    window.addEventListener("wheel", (e) => {
+
+        // Solo PC
+        if (window.innerWidth < 992) return;
+
+        if (animating) {
+            e.preventDefault();
+            return;
+        }
+
+        const eventsTop = events.getBoundingClientRect().top + window.scrollY;
+
+        // BAJAR: HOME → EVENTS
+        if (e.deltaY > 0 && window.scrollY < eventsTop - 80) {
+
+            e.preventDefault();
+
+            animating = true;
+
+            window.scrollTo({
+                top: eventsTop,
+                behavior: "smooth"
+            });
+
+            setTimeout(() => {
+                animating = false;
+            }, 1200);
+        }
+
+        // SUBIR: EVENTS → HOME
+        else if (e.deltaY < 0 && window.scrollY >= eventsTop - 80) {
+
+            e.preventDefault();
+
+            animating = true;
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+            setTimeout(() => {
+                animating = false;
+            }, 1200);
+        }
+
+    }, { passive: false });
+
+});
+</script>
 </body>
 </html>
